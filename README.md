@@ -7,7 +7,7 @@
 [![Paris](https://img.shields.io/badge/Paris-France-20232a?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/test-Banal)
 [![42](https://img.shields.io/badge/École-42-000000?style=flat-square&logo=42&logoColor=white)](https://42.fr/)
 [![Focus](https://img.shields.io/badge/Focus-Data%20%26%20IA-6554c0?style=flat-square)](https://github.com/test-Banal?tab=repositories)
-[![Open to opportunities](https://img.shields.io/badge/Stage-Data%20%26%20IA-16a085?style=flat-square&logo=Handshake&logoColor=white)](https://github.com/test-Banal)
+[![Open to opportunities](https://img.shields.io/badge/Stage-Data%20%26%20IA-16a085?style=flat-square)](https://github.com/test-Banal)
 
 </div>
 
@@ -58,23 +58,11 @@ uv · pytest · Ruff · mypy · VS Code · Jupyter
 | [**Inception**](https://github.com/test-Banal/Inception) | Infrastructure de services conteneurisés avec Docker, NGINX, WordPress et MariaDB, réalisée dans le cursus 42. |
 | [**ft_irc**](https://github.com/test-Banal/ft_irc) | Serveur IRC en C++ : sockets TCP, commandes, salons et gestion de plusieurs clients. |
 
-<div align="center">
-
 ## 📊 Activité GitHub
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=test-Banal&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="Statistiques GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=test-Banal&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Langages les plus présents dans les dépôts">
-
-<sub>Les langages reflètent le contenu des dépôts publics ; ils ne mesurent pas un niveau de maîtrise.</sub>
-
-</div>
+[Voir mes dépôts publics](https://github.com/test-Banal?tab=repositories) · [Voir mes contributions](https://github.com/test-Banal)
 
 ## 📫 Me retrouver
 
 [![GitHub](https://img.shields.io/badge/GitHub-test--Banal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/test-Banal)
-
-<div align="center">
-
-<sub>Conçu avec curiosité, café et quelques lignes de code ☕</sub>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alban%20Neumann-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alban-neu/)
